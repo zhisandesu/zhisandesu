@@ -4,7 +4,7 @@
 
 ## 更新项目
 
-1. README 先放正在制作的原创游戏，再放《异环》同人游戏、个人网站和桌宠。旧作品留在折叠区。
+1. README 先放正在制作的原创游戏，再放《异环》同人游戏、个人网站、桌宠和开源程序。旧作品留在折叠区。
 2. 明确标注开发中、Demo 或已发布；只有验证过的地址才添加为试玩或下载入口。
 3. 项目宣传插画与实机截图分别标明，不用插画冒充实际功能。
 4. 柯朵下载入口使用 `releases/latest`，新版本发布后不必每次更换主页链接。
@@ -12,7 +12,9 @@
 
 ## 图片
 
-- [星星发夹头像](assets/profile/zhisan-star.jpg)和[掌机横幅](assets/profile/zhisan-sky.webp)配套使用。前者直接上传 GitHub，后者放在 README 开头。两张均由即梦生成。
+- [布洛琪与弥露](assets/profile/blochi-milu.jpg)用于 GitHub 账号头像，[云端掌机](assets/profile/blochi-sky.webp)用于 README 横幅。两张均由即梦生成。上一版星星发夹女孩保留供回退。
+- [页面图标](assets/notebook/)中的魔法书、药瓶、齿轮、背包、布洛琪和弥露取自《魔女与小小深渊》的游戏界面。工具和社交平台的标志使用 [Simple Icons 11.15.0](https://www.npmjs.com/package/simple-icons/v/11.15.0) 的图标，已保存在仓库内。改动项目时保持技术徽章与实际使用的软件一致。
+- 「开源程序」按钮指向本页的 `#programs`，下面是[无界画布](assets/projects/wujie.webp)和[粒子演示](assets/projects/particle.webp)的界面截图。画布只展示程序自带的演示素材。
 - [魔女与小小深渊](assets/projects/tiny-abyss.webp)沿用游戏官网插画和题字。[网站桌面](assets/profile/desktop.webp)来自访客模式。重新截图时避开私人信息和聊天记录。
 - 《异环涂色祭》用主菜单和鲸浪栈桥实机截图。下载指向 [最新发布页](https://github.com/zhisandesu/yihuan-color-fest/releases/latest)。另外两款同人游戏的封面链接到试玩页，文字里另放下载入口。
 
