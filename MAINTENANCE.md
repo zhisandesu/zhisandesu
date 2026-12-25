@@ -4,7 +4,7 @@
 
 ## 更新项目
 
-1. 在 README 的“游戏与桌宠”或“网站与交互实验”中更新项目介绍。
+1. README 先放正在制作的原创游戏，再放《异环》同人游戏、个人网站和桌宠。旧作品留在折叠区。
 2. 明确标注开发中、Demo 或已发布；只有验证过的地址才添加为试玩或下载入口。
 3. 项目宣传插画与实机截图分别标明，不用插画冒充实际功能。
 4. 柯朵下载入口使用 `releases/latest`，新版本发布后不必每次更换主页链接。
@@ -12,14 +12,18 @@
 
 ## 图片
 
-- `assets/profile/blanche-avatar-round-2026.png`：已选定的圆润版布朗琪头像，蓝紫背景；对应的 `blanche-avatar-round-upload.jpg` 用于账号头像上传。此前头像保留为历史候选，不作为当前版本。
-- `assets/profile/zhisan-five-friends-2026.png`：当前 GitHub README 横幅，用户选定的五人沙发合照 B 版；角色为《空庭残响》主角、埃拉拉、柯朵、布朗琪与维尔莎。游戏主角以《空庭残响》加载界面为参考，不标为《余色》。旧横幅保留。
+- [星星发夹头像](assets/profile/zhisan-star.jpg)和[掌机横幅](assets/profile/zhisan-sky.webp)配套使用。前者直接上传 GitHub，后者放在 README 开头。两张均由即梦生成。
+- [魔女与小小深渊](assets/projects/tiny-abyss.webp)沿用游戏官网插画和题字。[网站桌面](assets/profile/desktop.webp)来自访客模式。重新截图时避开私人信息和聊天记录。
+- 《异环涂色祭》用主菜单和鲸浪栈桥实机截图。下载指向 [最新发布页](https://github.com/zhisandesu/yihuan-color-fest/releases/latest)。另外两款同人游戏的封面链接到试玩页，文字里另放下载入口。
+
+- `assets/profile/blanche-avatar-round-2026.png`：旧版布朗琪头像，保留供回退。
+- `assets/profile/zhisan-five-friends-2026.png`：旧版五人沙发合照 B 版。角色为《空庭残响》主角、埃拉拉、柯朵、布朗琪与维尔莎。游戏主角以《空庭残响》加载界面为参考，不标为《余色》。旧横幅保留。
 - `assets/profile/zhisan-anime-wallpaper-2026.png`：无字横版壁纸。
 - `assets/projects/`：游戏宣传图与桌宠封面。
 
 头像和页面横幅分别管理。替换 README 图片不会自动更换 GitHub 账号头像；账号头像需在个人资料设置中上传。旧图片与版本历史保留，便于回退。
 
-网站图文展示保留音乐粒子、角色助手、小说档案与本地 Live2D 伴侣，不因新增游戏或桌宠卡片而整体移除。更新时优先替换对应截图与说明；界面截图与宣传插画分别标注。旧记忆面板截图含个人会话内容，不在 README 中恢复展示。
+旧版网站、音乐粒子、角色助手、小说档案与本地 Live2D 伴侣保留在折叠区。更新时优先替换对应截图与说明；界面截图与宣传插画分别标注。旧记忆面板截图含个人会话内容，不在 README 中恢复展示。
 
 ## 内容边界
 
